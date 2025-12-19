@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My DAILY Blog</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Quicksand:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- Theme Toggle -->
+<button id="themeToggle">🌙</button>
+
+<!-- Scroll to Top -->
+<button id="scrollTop">⬆</button>
+
+<!-- Falling Flowers -->
+<div class="flowers"></div>
+
+<header>
+  <h1>🌸My Daily Blog</h1>
+  <p>Soft thoughts, cute vibes, and creativity</p>
+</header>
+
+<nav>
+  <a href="#home">Home</a>
+  <a href="#about">About Me</a>
+  <a href="#blog">Blog</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<!-- HOME -->
+<section id="home" class="card">
+  <h2>✨ Mini Mood</h2>
+  <p id="mood">😊 Feeling calm</p>
+  <button onclick="changeMood()">Change Mood</button>
+
+  <h3>💌 Visitor Compliment</h3>
+  <p id="compliment">Click below!</p>
+  <button onclick="generateCompliment()">Generate</button>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="card">
+  <h2>🌷 About Me</h2>
+  <img src="love.jpeg"<style>
+  </style>
+  <img src="ming.jpg" alt="ming.jpg">
+  <img src="cic.jpg" alt="cic.jpg">
+  <p>
+    Hi! Everyone Im Jean Crystal Z Buar you can call me Tala.I’m a student who loves share my day, thoughts, and creativity.
+      This is a small space
+      where I share my daily
+      thoughts, experiences, and
+      little moments in life. I
+      created this blog to
+      express myself, track my
+      growth, and spread
+      positive and honest
+      reflections.
+      
+      Here, you’ll find simple
+      stories, small wins, and
+      gentle reminders to keep 
+      going—one day at a time.
+      Thank you for being here and taking a moment to read. 💜 🌸
+  </p>
+
+  <div class="stickers">
+    <img src="wow.png" class="sticker">
+    <img src="hi.jpg" class="sticker">
+    <img src="hope.jpg" class="sticker">
+    <img src="shh.jpg" class="sticker">
+  </div>
+</section>
+
+<!-- BLOG -->
+<section id="blog" class="card">
+  <h2>📖 Blog Posts</h2>
+
+  <div class="post" onclick="openModal('Post','today,I woke up feeling a little tired, yet determined to get through the day.I reminded myself that small step are still progress. 🌸')">
+    🌼 My Day
+  </div>
+
+  <div class="post" onclick="openModal('Post','Avoided a small midtake today- feeling proud💜')">
+    🌷 Small Wins
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="card">
+  <h2>💬 Contact Me</h2>
+  <form>
+    <input type="text" placeholder="Name" required>
+    <input type="email" placeholder="Email" required>
+    <textarea placeholder="Message"></textarea>
+    <button type="submit">Send 💕</button>
+  </form>
+
+  <h3>💭 Comment</h3>
+  <textarea id="commentBox" placeholder="Leave a comment..."></textarea>
+  <button onclick="saveComment()">Post</button>
+  <ul id="comments"></ul>
+</section>
+
+<footer>
+  <p>© 2025 My Daily Blog 💙🌸</p>
+</footer>
+
+<!-- BLOG MODAL -->
+<div id="modal" class="modal">
+  <div class="modal-content">
+    <span onclick="closeModal()">✖</span>
+    <h2 id="modalTitle"></h2>
+    <p id="modalText"></p>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
